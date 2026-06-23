@@ -5,7 +5,7 @@ This project recreates the look and feel of WhatsApp with a responsive chat inte
 
 ## 🚀 Live Demo
 
-()
+(https://pratikmishra-debug.github.io/Whatsapp-Clone-/)
 
 ## 📸 Preview
 
@@ -27,5 +27,9 @@ This project recreates the look and feel of WhatsApp with a responsive chat inte
 - HTML5
 - CSS3
 
+👨‍💻 Author
 
-## 📂 Project Structure
+Pratik Mishra
+
+GitHub:
+https://github.com/PratikMishra-debug
